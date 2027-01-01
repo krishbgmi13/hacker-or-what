@@ -1,5 +1,6 @@
-# The script of the game goes in this file.
-
+﻿# The script of the game goes in this file.
+define eileen = Character("Eileen")
+define shinchan = Character("Shinchan", color="20FAFA")
 
  
 # The game starts here.
