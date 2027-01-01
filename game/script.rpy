@@ -1,11 +1,7 @@
-﻿# The script of the game goes in this file.
-
-# Declare characters used by this game. The color argument colorizes the
-# name of the character.
-
-define e = Character("Eileen")
+# The script of the game goes in this file.
 
 
+ 
 # The game starts here.
 
 label start:
@@ -24,9 +20,11 @@ label start:
 
     # These display lines of dialogue.
 
-    e "You've created a new Ren'Py game."
+    shinchan "Hi! My name is Shinchan! how are you? do you want to play a game with me?"
 
-    e "Once you add a story, pictures, and music, you can release it to the world!"
+    eileen "You've created a new Ren'Py game."
+
+    eileen "Once you add a story, pictures, and music, you can release it to the world!"
 
     # This ends the game.
 
